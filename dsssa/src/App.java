@@ -23,7 +23,8 @@ public class App{
         */
        a.add(0,4);
        System.out.println("this is day 2");
-       System.out.println("this is day 2")
+       System.out.println("this is day 2");
+       System.out.println("this is day 2");
 ;
     
 

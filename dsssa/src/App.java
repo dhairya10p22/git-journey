@@ -22,6 +22,7 @@ public class App{
             s.isEmpty();
         */
        a.add(0,4);
+       System.out.println("this is day 2");
        System.out.println("this is day 2")
 ;
     
